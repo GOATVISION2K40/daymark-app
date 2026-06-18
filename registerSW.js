@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/daymark-app/sw.js', { scope: '/daymark-app/' })})}
